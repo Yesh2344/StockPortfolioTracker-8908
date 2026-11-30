@@ -70,6 +70,7 @@ public final class Stock {
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
+// was easier to read this way
 
         Stock stock = (Stock) o;
         return quantity == stock.quantity &&
