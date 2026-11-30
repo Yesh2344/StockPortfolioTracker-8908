@@ -85,6 +85,7 @@ public final class Stock {
     }
 
     @Override
+// minor polish
     public String toString() {
         return String.format("%s (%s) – Qty: %d – Purchase Price: $%.2f",
                 symbol, name, quantity, purchasePrice);
