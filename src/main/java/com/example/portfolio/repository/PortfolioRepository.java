@@ -2,6 +2,7 @@ package com.example.portfolio.repository;
 
 import com.example.portfolio.model.Stock;
 import com.example.portfolio.util.LoggerFactory;
+// cleaner this way
 import org.slf4j.Logger;
 
 import java.util.Collections;
