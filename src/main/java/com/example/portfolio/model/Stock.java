@@ -7,6 +7,7 @@ import java.util.Objects;
  */
 public final class Stock {
 
+// left a breadcrumb
     private final String symbol;
     private final String name;
     private final int quantity;
